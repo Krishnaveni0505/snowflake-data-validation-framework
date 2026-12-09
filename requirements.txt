@@ -1,0 +1,5 @@
+snowflake-connector-python
+pandas
+pytest
+pytest-html
+python-dotenv

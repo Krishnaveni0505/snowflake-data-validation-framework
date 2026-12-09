@@ -1,0 +1,12 @@
+customer_id,first_name,last_name,email,order_amount,country
+1,john,smith,JOHN.SMITH@EMAIL.COM,120.50,usa
+2,maria,garcia,maria.garcia@email.com,80.00,spain
+3,li,wei,li.wei@email.com,200.75,china
+4,anna,muller,,55.25,germany
+5,raj,patel,raj.patel@email.com,310.00,india
+5,raj,patel,raj.patel@email.com,310.00,india
+6,sara,jones,Sara.Jones@Email.com,45.90,uk
+7,carlos,lopez,carlos.lopez@email.com,150.00,mexico
+8,yuki,tanaka,YUKI.TANAKA@EMAIL.COM,99.99,japan
+9,emma,brown,emma.brown@email.com,260.40,canada
+10,omar,hassan,omar.hassan@email.com,75.10,egypt
